@@ -419,6 +419,7 @@ export default function Settings ({ ssrData }) {
                   <ul>
                     <li>hide posts if net investment (cost + zaps + boost - downzaps) is less than this</li>
                     <li>set to zero or negative to see more content, including heavily downzapped posts</li>
+                    <li>on lit/top feeds this applies to your own posts too; on new/notifications your own posts are always shown</li>
                   </ul>
                 </Info>
               </div>
